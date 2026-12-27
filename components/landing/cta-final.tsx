@@ -8,8 +8,7 @@ export function CtaFinal() {
           Deja de construir un negocio que depende de otras personas para funcionar.
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-          Si ya tienes ventas, el siguiente paso no necesariamente es hacer más. Puede ser tener
-          más control sobre cómo vendes, cómo produces y cómo operas.
+          Si ya vendes y el freno es no tener sistema propio, el siguiente paso es construir uno que funcione sin depender de que alguien más esté disponible.
         </p>
 
         <div className="mt-10 flex justify-center">
