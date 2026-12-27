@@ -1,16 +1,8 @@
 const steps = [
-  {
-    step: 'Construyo',
-    text: 'Primero construyo el sistema que tu negocio realmente necesita.',
-  },
-  {
-    step: 'Equipo',
-    text: 'Después te doy las herramientas para operarlo.',
-  },
-  {
-    step: 'Enseño',
-    text: 'Y te enseño a manejarlo con claridad.',
-  },
+  'Construyo el sistema que tu negocio necesita, partiendo de cómo ya vendes.',
+  'Te dejo las herramientas para generar contenido y ventas sin depender de terceros.',
+  'Te enseño a usarlo (dos sesiones + material).',
+  'Te acompaño: una sesión de seguimiento a los 15 días para ajustar lo que ya estás usando.',
 ]
 
 export function Enfoque() {
@@ -33,23 +25,21 @@ export function Enfoque() {
           </p>
         </div>
 
-        <ol className="mt-14 grid gap-px overflow-hidden rounded-xl border border-ink-border bg-ink-border sm:grid-cols-3">
+        <ol className="mt-14 grid gap-px overflow-hidden rounded-xl border border-ink-border bg-ink-border sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((item, index) => (
-            <li key={item.step} className="bg-ink p-7 sm:p-8">
+            <li key={item} className="bg-ink p-7 sm:p-8">
               <span className="font-mono text-sm text-ink-muted tabular-nums">
                 0{index + 1}
               </span>
-              <h3 className="mt-4 text-lg font-semibold tracking-tight">{item.step}</h3>
               <p className="mt-2 text-base leading-relaxed text-ink-muted text-pretty">
-                {item.text}
+                {item}
               </p>
             </li>
           ))}
         </ol>
 
         <div className="mt-12 max-w-2xl border-t border-ink-border pt-8 text-lg font-medium tracking-tight text-balance sm:text-xl">
-          El objetivo no es crear una nueva dependencia. Es reducirla. Que salgas con
-          infraestructura + herramientas + conocimiento real.
+          El objetivo no es entregarte algo y desaparecer. Es que salgas con el sistema, las herramientas y la capacidad de seguir sin mí.
         </div>
       </div>
     </section>
